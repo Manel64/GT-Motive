@@ -843,6 +843,6 @@ y verificar que todos los comandos finalizan correctamente.
 
 ---
 
-## Autor
+## Autor Manel Jiménez Bautista
 
 Prueba técnica desarrollada para el proceso de selección de **GT Motive**.
